@@ -49,5 +49,5 @@ https://github.com/cryptozeny/cpuminer-kawaii
 2. opt(yescryptr8) >> 무려 CPU 온도가 표시된다. 하지만 성능이 조금 떨어지며 ARM 및 스마트폰에서 불가능하다는 단점이 있다. 
 3. macchky-2.6 & bitzeny-2.4-official (공동 3위) >> 무난하지만 보여지는 정보가 조금 부족하고 칼라 텍스트를 지원하지 않는다.
 
-추천
+## 추천
 kawaii의 편의성은 뛰어나지만 아직 개발중인 단계이기 때문에 편의성은 조금 떨어지지만 모든면에서 무난한 `cpuminer-macchky`를 추천한다.

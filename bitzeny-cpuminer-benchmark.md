@@ -51,9 +51,7 @@ https://github.com/cryptozeny/cpuminer-kawaii
 
 ## 추천
 사용전반
-
-kawaii의 편의성은 뛰어나지만 아직 개발중인 단계이기 때문에 편의성은 조금 떨어지지만 속도가 가장 빠른 `cpuminer-macchky`를 추천한다.
+* kawaii의 편의성은 뛰어나지만 아직 개발중인 단계이기 때문에 편의성은 조금 떨어지지만 속도가 가장 빠른 `cpuminer-macchky`를 추천한다.
 
 온도체크
-
-CPU의 온도가 표시되는 막강한 기능이 지원되는 `cpuminer-opt`를 사용하길 추천한다. 단 ARM은 지원되지 않으며 `yescryptr8` 플래그를 사용해야한다. 온도측정 기능은 매우 좋지만 속도는 10% 가량 떨어진다.
+* CPU의 온도가 표시되는 막강한 기능이 지원되는 `cpuminer-opt`를 사용하길 추천한다. 단 ARM은 지원되지 않으며 `yescryptr8` 플래그를 사용해야한다. 온도측정 기능은 매우 좋지만 속도는 10% 가량 떨어진다.

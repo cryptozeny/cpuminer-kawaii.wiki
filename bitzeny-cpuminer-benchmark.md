@@ -1,4 +1,4 @@
-## CPUMINER BENCHMARK
+## BitZeny CPUMINER BENCHMARK
 먼저 이 벤치마크는 편향되어 있음을 밝힌다! 필자는 `cpuminer-kawaii`의 개발자이다.
 
 ## CPUMINER LIST

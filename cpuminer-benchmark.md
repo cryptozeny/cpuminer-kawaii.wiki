@@ -11,31 +11,31 @@ https://github.com/JayDDee/cpuminer-opt
 4. cpuminer-kawaii
 https://github.com/cryptozeny/cpuminer-kawaii
 
-#### cpu: i5-6300U @2.4gHz 4cpus / amd64 ubuntu 16.04
-###### benchmark on zny.semi-pool.com (100 accepted)
-bitzeny-2.4-official:	1.2 kH/s
-macchky-2.6:		1.2 kH/s
-opt(yescryptr8):	1.05 kH/s
-kawaii:			1.2 kH/s
+### cpu: i5-6300U @2.4gHz 4cpus / amd64 ubuntu 16.04
+#### benchmark on zny.semi-pool.com (100 accepted)
+ * bitzeny-2.4-official:	`1.2 kH/s`
+ * macchky-2.6:		`1.2 kH/s`
+ * opt(yescryptr8):	`1.05 kH/s`
+ * kawaii:			`1.2 kH/s`
 
-###### benchmark only
-bitzeny-2.4-official:	1.2 kH/s
-macchky-2.6:		1.2 kH/s
-opt(yescryptr8):	1.09 kH/s
-kawaii:			1.2 kH/s
+#### benchmark only
+ * bitzeny-2.4-official:	`1.2 kH/s`
+ * macchky-2.6:		`1.2 kH/s`
+ * opt(yescryptr8):	`1.09 kH/s`
+ * kawaii:			`1.2 kH/s`
 
-#### cpu: ARM RaspberryPi aarch64 @1.4gHz 8cpus / amd64 16.04
-###### benchmark on zny.semi-pool.com (50 accepted)
-bitzeny-2.4-official:	0.46 kH/s
-macchky-2.6:		0.51 kH/s
-opt(yescryptr8):	ARM Unsupported 
-kawaii:			0.51 kH/s
+### cpu: ARM RaspberryPi aarch64 @1.4gHz 8cpus / amd64 16.04
+#### benchmark on zny.semi-pool.com (50 accepted)
+ * bitzeny-2.4-official:	`0.46 kH/s`
+ * macchky-2.6:		`0.51 kH/s`
+ * opt(yescryptr8):	`ARM Unsupported`
+ * kawaii:			`0.51 kH/s`
 
-###### benchmark only
-bitzeny-2.4-official:	0.46 kH/s
-macchky-2.6:		0.5 kH/s
-opt(yescryptr8):	ARM Unsupported 
-kawaii:			0.506 kH/s
+#### benchmark only
+ * bitzeny-2.4-official:	`0.46 kH/s`
+ * macchky-2.6:		`0.5 kH/s`
+ * opt(yescryptr8):	`ARM Unsupported` 
+ * kawaii:			`0.506 kH/s`
 
 ## 결론
 
@@ -48,3 +48,6 @@ kawaii:			0.506 kH/s
 1. kawaii >> 칼라 텍스트로 표시되며 정보를 더 많이 보여준다. 하지만 아직 윈도우용 빌드가 없다.
 2. opt(yescryptr8) >> 무려 CPU 온도가 표시된다. 하지만 성능이 조금 떨어지며 ARM 및 스마트폰에서 불가능하다는 단점이 있다. 
 3. macchky-2.6 & bitzeny-2.4-official (공동 3위) >> 무난하지만 보여지는 정보가 조금 부족하고 칼라 텍스트를 지원하지 않는다.
+
+추천
+kawaii의 편의성은 뛰어나지만 아직 개발중인 단계이기 때문에 편의성은 조금 떨어지지만 모든면에서 무난한 `cpuminer-macchky`를 추천한다.
